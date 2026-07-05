@@ -1,0 +1,2 @@
+-keep class com.expiryhub.app.data.local.** { *; }
+-keepattributes *Annotation*

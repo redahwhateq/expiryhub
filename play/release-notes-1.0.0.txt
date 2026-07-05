@@ -1,0 +1,10 @@
+Initial release of ExpiryHub.
+
+- Offline expiry tracking with optional date and time
+- Local reminders, including approximately 1 hour and 30 minutes before timed expiries
+- Search, filters, sorting, and status counters
+- Optional photos, notes, quantities, and custom categories
+- Optional biometric or device-credential app lock
+- Light, dark, and system themes
+- Local JSON and CSV export/import
+- No accounts, ads, analytics, tracking, or cloud services

@@ -1,0 +1,12 @@
+ExpiryHub Privacy Policy
+Effective date: 5 July 2026
+
+ExpiryHub works entirely offline. Item details, notes, quantities, dates, settings, and optional photos are stored locally on the user's device.
+
+ExpiryHub does not collect, transmit, sell, or share user data. It contains no accounts, advertising, analytics, tracking, cloud services, or external APIs.
+
+Notification permission is used only for local expiry reminders. Photos are selected only when the user chooses the Android system picker and are copied into the app's private storage. Optional biometric or device-credential authentication is performed by Android; ExpiryHub never receives or stores fingerprint, face, PIN, pattern, or password data.
+
+Users are responsible for protecting exported JSON or CSV backup files. ExpiryHub is a reminder tool, not an official document, medical, identity, legal, insurance, or financial manager. Users are responsible for entered information and for acting on reminders.
+
+Support Email: redahwhateq@gmail.com
